@@ -31,7 +31,7 @@ python Dump_MifareClassic1K.py
 To analyze your dumped file, run:
 
 ```bash
-python NFC-Dump_Analyze.py ./card_dump.mfd
+python ./NFC-Dump_Analyze.py ./card_dump.mfd
 ```
 
 
@@ -49,3 +49,6 @@ Install dependencies:
 ```bash
 pip install adafruit-circuitpython-pn532 pyserial
 ```
+
+To read your dumps, you can check zhovner's MFDRead tool:
+https://github.com/zhovner/mfdread
